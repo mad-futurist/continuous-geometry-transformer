@@ -8,4 +8,6 @@ outputs/**/predictions/
 outputs/**/datasets/
 outputs/**/pilot_copy/
 *.npz
+outputs/*.zip
+outputs/*.zip.sha256
 

@@ -2,6 +2,7 @@
 starter/** -text
 CGT_prompt.md -text
 EXPERIMENT_REQUEST.md -text
+outputs/** -text -whitespace linguist-generated=true
 *.png binary
 *.npz binary
 *.pt binary

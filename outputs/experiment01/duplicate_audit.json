@@ -1,0 +1,8 @@
+{
+  "cross_split_hash_collisions": [],
+  "near_duplicate_descriptor": "endpoint count + 16 quantiles of scale-normalized pair distances",
+  "near_duplicate_min_distance": 0.06706980990059119,
+  "near_duplicate_screen_threshold": 1e-05,
+  "near_duplicate_screen_count": 0,
+  "limitation": "descriptor screen is not a proof of non-equivalence"
+}

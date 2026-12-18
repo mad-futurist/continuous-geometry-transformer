@@ -1,0 +1,180 @@
+{
+  "features": [
+    "radius_from_visible_scene_center",
+    "visible_fragment_length",
+    "visible_spacing"
+  ],
+  "validation_auc": 0.5677494824016563,
+  "validation_balanced_accuracy": 0.5411594202898551,
+  "none_prevalence": 0.49640287769784175,
+  "constant_accuracy": 0.5035971223021583,
+  "development_generator_before_fix_auc": 0.6583343425780147,
+  "fix": "IID visible fragment lengths independent of free ends; independent density per fragment",
+  "remaining_limitation": "weak radial/end-location cue remains; not claimed perfectly artifact-free"
+}
+generated train: 400 scenes (4.8s)
+generated val: 100 scenes (1.4s)
+generated iid: 200 scenes (2.4s)
+generated gap: 200 scenes (2.5s)
+generated composition: 200 scenes (2.4s)
+generated gap_val: 100 scenes (1.2s)
+generated family: 200 scenes (2.3s)
+generated context: 200 scenes (0.6s)
+generated ambiguous: 40 scenes (0.1s)
+RUN distance seed=0
+DONE distance 0 composition F1=0.6070 (7.5s)
+RUN tangent seed=0
+DONE tangent 0 composition F1=0.9529 (12.3s)
+RUN hermite seed=0
+DONE hermite 0 composition F1=0.9617 (15.9s)
+RUN pair seed=42
+pair seed=42 epoch=1 train=1.9409 val=1.0649
+pair seed=42 epoch=10 train=0.0350 val=0.0288
+pair seed=42 epoch=20 train=0.0293 val=0.0260
+pair seed=42 epoch=25 train=0.0295 val=0.0234
+DONE pair 42 composition F1=0.9781 (14.3s)
+RUN pair seed=43
+pair seed=43 epoch=1 train=2.0504 val=1.2191
+pair seed=43 epoch=10 train=0.0370 val=0.0287
+pair seed=43 epoch=20 train=0.0306 val=0.0234
+pair seed=43 epoch=25 train=0.0301 val=0.0219
+DONE pair 43 composition F1=0.9754 (13.8s)
+RUN pair seed=44
+pair seed=44 epoch=1 train=2.1617 val=1.3814
+pair seed=44 epoch=10 train=0.0366 val=0.0282
+pair seed=44 epoch=20 train=0.0306 val=0.0230
+pair seed=44 epoch=25 train=0.0291 val=0.0222
+DONE pair 44 composition F1=0.9781 (11.8s)
+RUN pair seed=45
+pair seed=45 epoch=1 train=2.2376 val=1.4839
+pair seed=45 epoch=10 train=0.0356 val=0.0280
+pair seed=45 epoch=20 train=0.0303 val=0.0225
+pair seed=45 epoch=25 train=0.0289 val=0.0219
+DONE pair 45 composition F1=0.9794 (9.4s)
+RUN pair seed=46
+pair seed=46 epoch=1 train=2.0353 val=1.1974
+pair seed=46 epoch=10 train=0.0369 val=0.0283
+pair seed=46 epoch=20 train=0.0307 val=0.0227
+pair seed=46 epoch=25 train=0.0292 val=0.0233
+DONE pair 46 composition F1=0.9781 (9.2s)
+RUN local seed=42
+local seed=42 epoch=1 train=2.0297 val=1.4048
+local seed=42 epoch=10 train=0.0364 val=0.0313
+local seed=42 epoch=20 train=0.0227 val=0.0294
+local seed=42 epoch=25 train=0.0209 val=0.0302
+DONE local 42 composition F1=0.9781 (13.9s)
+RUN local seed=43
+local seed=43 epoch=1 train=1.9671 val=1.3367
+local seed=43 epoch=10 train=0.0352 val=0.0335
+local seed=43 epoch=20 train=0.0275 val=0.0390
+local seed=43 epoch=25 train=0.0216 val=0.0261
+DONE local 43 composition F1=0.9781 (14.4s)
+RUN local seed=44
+local seed=44 epoch=1 train=1.9734 val=1.3546
+local seed=44 epoch=10 train=0.0354 val=0.0406
+local seed=44 epoch=20 train=0.0240 val=0.0272
+local seed=44 epoch=25 train=0.0241 val=0.0300
+DONE local 44 composition F1=0.9755 (16.0s)
+RUN local seed=45
+local seed=45 epoch=1 train=2.0043 val=1.3332
+local seed=45 epoch=10 train=0.0347 val=0.0298
+local seed=45 epoch=20 train=0.0305 val=0.0238
+local seed=45 epoch=25 train=0.0224 val=0.0315
+DONE local 45 composition F1=0.9754 (14.0s)
+RUN local seed=46
+local seed=46 epoch=1 train=1.9222 val=1.3083
+local seed=46 epoch=10 train=0.0340 val=0.0356
+local seed=46 epoch=20 train=0.0252 val=0.0311
+local seed=46 epoch=25 train=0.0278 val=0.0328
+DONE local 46 composition F1=0.9761 (10.5s)
+RUN transformer seed=42
+transformer seed=42 epoch=1 train=1.7517 val=1.0140
+transformer seed=42 epoch=10 train=0.0298 val=0.0509
+transformer seed=42 epoch=20 train=0.0175 val=0.0285
+transformer seed=42 epoch=25 train=0.0163 val=0.0320
+DONE transformer 42 composition F1=0.9693 (13.8s)
+RUN transformer seed=43
+transformer seed=43 epoch=1 train=1.6726 val=0.9008
+transformer seed=43 epoch=10 train=0.0311 val=0.0439
+transformer seed=43 epoch=20 train=0.0175 val=0.0522
+transformer seed=43 epoch=25 train=0.0159 val=0.0559
+DONE transformer 43 composition F1=0.9675 (15.2s)
+RUN transformer seed=44
+transformer seed=44 epoch=1 train=1.7743 val=1.0125
+transformer seed=44 epoch=10 train=0.0270 val=0.0379
+transformer seed=44 epoch=20 train=0.0239 val=0.0477
+transformer seed=44 epoch=25 train=0.0143 val=0.0497
+DONE transformer 44 composition F1=0.9728 (12.6s)
+RUN transformer seed=45
+transformer seed=45 epoch=1 train=1.6995 val=0.9060
+transformer seed=45 epoch=10 train=0.0373 val=0.0391
+transformer seed=45 epoch=20 train=0.0168 val=0.0387
+transformer seed=45 epoch=25 train=0.0104 val=0.0429
+DONE transformer 45 composition F1=0.9645 (12.6s)
+RUN transformer seed=46
+transformer seed=46 epoch=1 train=1.6135 val=0.7746
+transformer seed=46 epoch=10 train=0.0391 val=0.0347
+transformer seed=46 epoch=20 train=0.0215 val=0.0419
+transformer seed=46 epoch=25 train=0.0174 val=0.0360
+DONE transformer 46 composition F1=0.9687 (14.2s)
+RUN gnn seed=42
+gnn seed=42 epoch=1 train=1.7868 val=1.0679
+gnn seed=42 epoch=10 train=0.0356 val=0.0397
+gnn seed=42 epoch=20 train=0.0180 val=0.0326
+gnn seed=42 epoch=25 train=0.0122 val=0.0369
+DONE gnn 42 composition F1=0.9653 (34.0s)
+RUN gnn seed=43
+gnn seed=43 epoch=1 train=1.5271 val=0.7638
+gnn seed=43 epoch=10 train=0.0326 val=0.0378
+gnn seed=43 epoch=20 train=0.0149 val=0.0396
+gnn seed=43 epoch=25 train=0.0095 val=0.0474
+DONE gnn 43 composition F1=0.9693 (50.0s)
+RUN gnn seed=44
+gnn seed=44 epoch=1 train=1.6978 val=0.9716
+gnn seed=44 epoch=10 train=0.0308 val=0.0377
+gnn seed=44 epoch=20 train=0.0162 val=0.0401
+gnn seed=44 epoch=25 train=0.0129 val=0.0391
+DONE gnn 44 composition F1=0.9694 (43.8s)
+RUN gnn seed=45
+gnn seed=45 epoch=1 train=1.7329 val=0.9465
+gnn seed=45 epoch=10 train=0.0332 val=0.0356
+gnn seed=45 epoch=20 train=0.0122 val=0.0384
+gnn seed=45 epoch=25 train=0.0128 val=0.0408
+DONE gnn 45 composition F1=0.9761 (41.1s)
+RUN gnn seed=46
+gnn seed=46 epoch=1 train=1.6718 val=0.9609
+gnn seed=46 epoch=10 train=0.0344 val=0.0369
+gnn seed=46 epoch=20 train=0.0177 val=0.0478
+gnn seed=46 epoch=25 train=0.0156 val=0.0478
+DONE gnn 46 composition F1=0.9721 (41.9s)
+RUN cgt seed=42
+cgt seed=42 epoch=1 train=1.7501 val=1.0078
+cgt seed=42 epoch=10 train=0.0340 val=0.0529
+cgt seed=42 epoch=20 train=0.0153 val=0.0306
+cgt seed=42 epoch=25 train=0.0220 val=0.0291
+DONE cgt 42 composition F1=0.9753 (33.5s)
+RUN cgt seed=43
+cgt seed=43 epoch=1 train=1.6721 val=0.9000
+cgt seed=43 epoch=10 train=0.0314 val=0.0404
+cgt seed=43 epoch=20 train=0.0145 val=0.0524
+cgt seed=43 epoch=25 train=0.0180 val=0.0543
+DONE cgt 43 composition F1=0.9688 (28.4s)
+RUN cgt seed=44
+cgt seed=44 epoch=1 train=1.7712 val=1.0054
+cgt seed=44 epoch=10 train=0.0266 val=0.0382
+cgt seed=44 epoch=20 train=0.0237 val=0.0378
+cgt seed=44 epoch=25 train=0.0231 val=0.0405
+DONE cgt 44 composition F1=0.9647 (38.1s)
+RUN cgt seed=45
+cgt seed=45 epoch=1 train=1.6983 val=0.9023
+cgt seed=45 epoch=10 train=0.0342 val=0.0424
+cgt seed=45 epoch=20 train=0.0171 val=0.0340
+cgt seed=45 epoch=25 train=0.0141 val=0.0363
+DONE cgt 45 composition F1=0.9654 (17.6s)
+RUN cgt seed=46
+cgt seed=46 epoch=1 train=1.6111 val=0.7755
+cgt seed=46 epoch=10 train=0.0398 val=0.0384
+cgt seed=46 epoch=20 train=0.0274 val=0.0280
+cgt seed=46 epoch=25 train=0.0163 val=0.0259
+DONE cgt 46 composition F1=0.9814 (15.1s)
+PRIMARY {"mean_difference": 0.002529153264226802, "per_seed": [0.006016433488785222, 0.0012840453408722308, -0.008139482006473298, 0.0008309990247118426, 0.012653770473238013], "ci95": [-0.005472598796305404, 0.010983981296805298], "n_seeds": 5, "n_base_scenes": 200, "bootstrap_repetitions": 2000, "practical_criterion_met": false}

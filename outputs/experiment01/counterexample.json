@@ -1,0 +1,8 @@
+{
+  "split": "composition",
+  "index": 27,
+  "seed": 42,
+  "cgt_scene_f1": 0.0,
+  "pair_scene_f1": 1.0,
+  "simple_beats_complex": true
+}

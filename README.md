@@ -4,6 +4,13 @@
 такого же Transformer без геометрической добавки в attention, при одинаковых
 входах, supervision и matching. Исходный пилот находится в `starter/` без правок.
 
+Выполненный CPU smoke: 400 train, 100 validation, по 200 сцен на тестовое условие,
+пять seed обучения. На Composition OOD: парный MLP — **0,9778 F1**, Transformer —
+**0,9686**, CGT — **0,9711**. Разность CGT−Transformer +0,0025, парный 95% интервал
+[−0,0055; +0,0110]: заранее выбранный критерий практической пользы не выполнен.
+Пройдены 16 тестов и сверены 61 600 результатов «сцена × метод × декодер».
+Целевой benchmark 10k и внешние данные не запускались.
+
 Основной отчёт: [research/experiment01_report_ru.md](research/experiment01_report_ru.md).
 Протокол: [research/protocol.md](research/protocol.md).
 Поставленный запрос сохранён в `EXPERIMENT_REQUEST.md`; исходный архивный — `CGT_prompt.md`.
@@ -27,7 +34,11 @@ uv pip install --python .venv/Scripts/python.exe -e . --no-deps
 .venv/Scripts/python.exe -m cgt.cli audit --config configs/smoke.yaml
 .venv/Scripts/python.exe -m cgt.cli run --config configs/smoke.yaml
 .venv/Scripts/python.exe -m cgt.cli controls --config configs/smoke.yaml
+.venv/Scripts/python.exe scripts/dataset_diagnostics.py
+.venv/Scripts/python.exe scripts/transformation_diagnostics.py
+.venv/Scripts/python.exe scripts/context_diagnostic_v1_1.py
 .venv/Scripts/python.exe -m cgt.cli report --config configs/smoke.yaml
+.venv/Scripts/python.exe scripts/append_report_analysis.py
 ```
 
 Повтор `run` продолжает прерванные обучения по `last.pt`, использует уже законченные
@@ -46,6 +57,15 @@ uv pip install --python .venv/Scripts/python.exe -e . --no-deps
 
 `configs/benchmark.yaml` задаёт целевой 10k train / 2k validation / 2k test бюджет.
 Наличие конфига не означает, что он был выполнен. Результаты — только в отчёте и CSV.
+Дополнительные диагностические скрипты привязаны к smoke-output. Context v1.1 —
+явно вторичная post-hoc проверка исправленного масштаба; первоначальные результаты
+context сохранены отдельно и не заменялись. Обоснование — в отчёте.
+
+Повтор исходного пилота без перезаписи архивных журналов:
+
+```powershell
+.venv/Scripts/python.exe scripts/reproduce_starter.py --seeds 42 43 44
+```
 
 ## Реализация
 

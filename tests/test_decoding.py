@@ -35,3 +35,13 @@ def test_ideal_predictions_none_and_no_forced_cardinality():
         assert row["exact_contours"]==row["n_contours"]
         assert row["cycles"]==0
     assert decode(-np.ones((4,4)),np.eye(4,dtype=bool))==set()
+
+
+def test_cycle_is_reported_in_open_curve_mode():
+    from cgt.data import make_scene
+    p=np.c_[np.linspace(0,1,6),np.zeros(6)]
+    scene=make_scene([p,p+2,p+4],[0,1,2],[],np.random.default_rng(0),{"base_id":"cycle","index":0})
+    inv=np.argsort(scene.meta["endpoint_permutation"])
+    pred={tuple(sorted((int(inv[i]),int(inv[j])))) for i,j in [(1,2),(3,4),(5,0)]}
+    row=scene_counts(scene,pred)
+    assert row["cycles"]==1 and row["fp"]==3 and row["exact_scene"]==0

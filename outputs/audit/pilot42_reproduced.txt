@@ -1,0 +1,21 @@
+validation 100
+linked_end_top1 0.7412, kept edges 804
+distance threshold -0.13085028 microF1 0.6746 exact_scene 0.0900
+linked_end_top1 0.9825, kept edges 792
+tangent threshold -0.14018114 microF1 0.9812 exact_scene 0.9000
+linked_end_top1 0.9956, kept edges 804
+MLP threshold 1.644847e-10 microF1 0.9950 exact_scene 0.9500
+IID 200
+linked_end_top1 0.7212, kept edges 1605
+distance threshold -0.13085028 microF1 0.6602 exact_scene 0.1100
+linked_end_top1 0.9772, kept edges 1587
+tangent threshold -0.14018114 microF1 0.9658 exact_scene 0.8450
+linked_end_top1 0.9909, kept edges 1615
+MLP threshold 1.644847e-10 microF1 0.9829 exact_scene 0.8800
+large gaps 200
+linked_end_top1 0.1256, kept edges 1089
+distance threshold -0.13085028 microF1 0.0000 exact_scene 0.0000
+linked_end_top1 0.7200, kept edges 113
+tangent threshold -0.14018114 microF1 0.0000 exact_scene 0.0000
+linked_end_top1 0.8225, kept edges 1562
+MLP threshold 1.644847e-10 microF1 0.7451 exact_scene 0.2250

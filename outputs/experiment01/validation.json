@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "prediction_scene_decoder_checks": 61600,
+  "primary_difference_recomputed": 0.002529153264226802,
+  "checkpoint_cgt42_replay_exact_f1": true,
+  "frozen_source_and_amendment_hashes": true,
+  "starter_files_unchanged": 11,
+  "pilot_metric_comparisons": 45,
+  "pytest_passed": 16
+}

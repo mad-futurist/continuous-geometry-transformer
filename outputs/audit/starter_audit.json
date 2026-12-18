@@ -1,0 +1,861 @@
+{
+  "source_files": {
+    "starter/README.md": {
+      "unchanged": true,
+      "sha256": "bb7cc24545de66c7227b584190ca019c452effed2cabb29ef2ebb253dd36610a"
+    },
+    "starter/cgt.py": {
+      "unchanged": true,
+      "sha256": "0392f295a1713beeb6af6fef45926ad60a2e8f7278de9823a1a546f89be0f2ae"
+    },
+    "starter/pilot.py": {
+      "unchanged": true,
+      "sha256": "4520a88b791a7bec5edeb00a3acf9465ecac79b7db38ff0f4fd17a061786a8a7"
+    },
+    "starter/summarize.py": {
+      "unchanged": true,
+      "sha256": "609fed439ceebc65582f69ed7380f08b70dc9ec7fb2b70cdc3272be46f040672"
+    },
+    "starter/neural.txt": {
+      "unchanged": true,
+      "sha256": "4734fda5d284bd3fa37406c5ca91cd914b03817837835137e0c4a1166c361a79"
+    },
+    "starter/neural43.txt": {
+      "unchanged": true,
+      "sha256": "8455d7691cbc6847863c57b22a14c058be67fc2da670c38e6e3070b1c4d4ef8c"
+    },
+    "starter/neural44.txt": {
+      "unchanged": true,
+      "sha256": "f256eba75ffd17bd1f0757adc66f71cf1f0d5da629fff00ccb31c26e18d3f045"
+    },
+    "starter/results.txt": {
+      "unchanged": true,
+      "sha256": "ad5f828c68b0dc0c4f8c41a3119b72d3c82a74d1885ffe5e5f3ea8208904f831"
+    },
+    "starter/results43.txt": {
+      "unchanged": true,
+      "sha256": "6a0bc6453dd07c779153eebd524acd55b47a72818717d76d0a7afefd8fe0fb0d"
+    },
+    "starter/results44.txt": {
+      "unchanged": true,
+      "sha256": "60c083e04766b62563bdec1e5b4c663d19a2d85cba7ef0a8905d9d0462691b0b"
+    },
+    "starter/metrics.csv": {
+      "unchanged": true,
+      "sha256": "7b13dff5fb1aa2dca24af7a7b7f3aec6e7245add7a8c2a53e211d6d81ca1c1e4"
+    }
+  },
+  "comparisons": [
+    {
+      "seed": 42,
+      "original": {
+        "split": "val",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.6746,
+        "exact": 0.09
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.6746,
+        "exact": 0.09
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 42,
+      "original": {
+        "split": "val",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.9812,
+        "exact": 0.9
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.9812,
+        "exact": 0.9
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 42,
+      "original": {
+        "split": "val",
+        "model": "MLP",
+        "threshold": 1.644847e-10,
+        "f1": 0.995,
+        "exact": 0.95
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "MLP",
+        "threshold": 1.644847e-10,
+        "f1": 0.995,
+        "exact": 0.95
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 42,
+      "original": {
+        "split": "iid",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.6602,
+        "exact": 0.11
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.6602,
+        "exact": 0.11
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 42,
+      "original": {
+        "split": "iid",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.9658,
+        "exact": 0.845
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.9658,
+        "exact": 0.845
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 42,
+      "original": {
+        "split": "iid",
+        "model": "MLP",
+        "threshold": 1.644847e-10,
+        "f1": 0.9829,
+        "exact": 0.88
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "MLP",
+        "threshold": 1.644847e-10,
+        "f1": 0.9829,
+        "exact": 0.88
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 42,
+      "original": {
+        "split": "gap",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.0,
+        "exact": 0.0
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.0,
+        "exact": 0.0
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 42,
+      "original": {
+        "split": "gap",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.0,
+        "exact": 0.0
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.0,
+        "exact": 0.0
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 42,
+      "original": {
+        "split": "gap",
+        "model": "MLP",
+        "threshold": 1.644847e-10,
+        "f1": 0.7451,
+        "exact": 0.225
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "MLP",
+        "threshold": 1.644847e-10,
+        "f1": 0.7451,
+        "exact": 0.225
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 42,
+      "original": {
+        "split": "val",
+        "model": "Transformer",
+        "threshold": -5.7669147,
+        "f1": 0.98,
+        "exact": 0.89
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "Transformer",
+        "threshold": -6.0682855,
+        "f1": 0.9838,
+        "exact": 0.9
+      },
+      "f1_delta": 0.0038000000000000256
+    },
+    {
+      "seed": 42,
+      "original": {
+        "split": "iid",
+        "model": "Transformer",
+        "threshold": -5.7669147,
+        "f1": 0.9823,
+        "exact": 0.885
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "Transformer",
+        "threshold": -6.0682855,
+        "f1": 0.9785,
+        "exact": 0.87
+      },
+      "f1_delta": -0.0037999999999999146
+    },
+    {
+      "seed": 42,
+      "original": {
+        "split": "gap",
+        "model": "Transformer",
+        "threshold": -5.7669147,
+        "f1": 0.6485,
+        "exact": 0.115
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "Transformer",
+        "threshold": -6.0682855,
+        "f1": 0.6293,
+        "exact": 0.09
+      },
+      "f1_delta": -0.019199999999999995
+    },
+    {
+      "seed": 42,
+      "original": {
+        "split": "val",
+        "model": "CGT",
+        "threshold": 2.5539306,
+        "f1": 0.9786,
+        "exact": 0.87
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "CGT",
+        "threshold": -5.5584658,
+        "f1": 0.9838,
+        "exact": 0.91
+      },
+      "f1_delta": 0.005199999999999982
+    },
+    {
+      "seed": 42,
+      "original": {
+        "split": "iid",
+        "model": "CGT",
+        "threshold": 2.5539306,
+        "f1": 0.9686,
+        "exact": 0.835
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "CGT",
+        "threshold": -5.5584658,
+        "f1": 0.9807,
+        "exact": 0.89
+      },
+      "f1_delta": 0.0121
+    },
+    {
+      "seed": 42,
+      "original": {
+        "split": "gap",
+        "model": "CGT",
+        "threshold": 2.5539306,
+        "f1": 0.1297,
+        "exact": 0.0
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "CGT",
+        "threshold": -5.5584658,
+        "f1": 0.6664,
+        "exact": 0.115
+      },
+      "f1_delta": 0.5367
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "val",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.6746,
+        "exact": 0.09
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.6746,
+        "exact": 0.09
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "val",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.9812,
+        "exact": 0.9
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.9812,
+        "exact": 0.9
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "val",
+        "model": "MLP",
+        "threshold": 3.1862608e-06,
+        "f1": 0.995,
+        "exact": 0.95
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "MLP",
+        "threshold": 3.1862608e-06,
+        "f1": 0.995,
+        "exact": 0.95
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "iid",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.6602,
+        "exact": 0.11
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.6602,
+        "exact": 0.11
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "iid",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.9658,
+        "exact": 0.845
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.9658,
+        "exact": 0.845
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "iid",
+        "model": "MLP",
+        "threshold": 3.1862608e-06,
+        "f1": 0.9857,
+        "exact": 0.91
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "MLP",
+        "threshold": 3.1862608e-06,
+        "f1": 0.9857,
+        "exact": 0.91
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "gap",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.0,
+        "exact": 0.0
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.0,
+        "exact": 0.0
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "gap",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.0,
+        "exact": 0.0
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.0,
+        "exact": 0.0
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "gap",
+        "model": "MLP",
+        "threshold": 3.1862608e-06,
+        "f1": 0.7459,
+        "exact": 0.195
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "MLP",
+        "threshold": 3.1862608e-06,
+        "f1": 0.7459,
+        "exact": 0.195
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "val",
+        "model": "Transformer",
+        "threshold": -5.1922274,
+        "f1": 0.9888,
+        "exact": 0.93
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "Transformer",
+        "threshold": 2.6056193,
+        "f1": 0.9824,
+        "exact": 0.89
+      },
+      "f1_delta": -0.006399999999999961
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "iid",
+        "model": "Transformer",
+        "threshold": -5.1922274,
+        "f1": 0.9878,
+        "exact": 0.925
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "Transformer",
+        "threshold": 2.6056193,
+        "f1": 0.9834,
+        "exact": 0.905
+      },
+      "f1_delta": -0.0043999999999999595
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "gap",
+        "model": "Transformer",
+        "threshold": -5.1922274,
+        "f1": 0.6853,
+        "exact": 0.14
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "Transformer",
+        "threshold": 2.6056193,
+        "f1": 0.3829,
+        "exact": 0.0
+      },
+      "f1_delta": -0.3024
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "val",
+        "model": "CGT",
+        "threshold": -5.7331904,
+        "f1": 0.985,
+        "exact": 0.91
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "CGT",
+        "threshold": -5.4121054,
+        "f1": 0.9925,
+        "exact": 0.95
+      },
+      "f1_delta": 0.007500000000000062
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "iid",
+        "model": "CGT",
+        "threshold": -5.7331904,
+        "f1": 0.9782,
+        "exact": 0.87
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "CGT",
+        "threshold": -5.4121054,
+        "f1": 0.9847,
+        "exact": 0.905
+      },
+      "f1_delta": 0.006500000000000061
+    },
+    {
+      "seed": 43,
+      "original": {
+        "split": "gap",
+        "model": "CGT",
+        "threshold": -5.7331904,
+        "f1": 0.6665,
+        "exact": 0.145
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "CGT",
+        "threshold": -5.4121054,
+        "f1": 0.6811,
+        "exact": 0.145
+      },
+      "f1_delta": 0.014600000000000057
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "val",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.6746,
+        "exact": 0.09
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.6746,
+        "exact": 0.09
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "val",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.9812,
+        "exact": 0.9
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.9812,
+        "exact": 0.9
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "val",
+        "model": "MLP",
+        "threshold": 4.1782742e-06,
+        "f1": 0.995,
+        "exact": 0.95
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "MLP",
+        "threshold": 4.1782742e-06,
+        "f1": 0.995,
+        "exact": 0.95
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "iid",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.6602,
+        "exact": 0.11
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.6602,
+        "exact": 0.11
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "iid",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.9658,
+        "exact": 0.845
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.9658,
+        "exact": 0.845
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "iid",
+        "model": "MLP",
+        "threshold": 4.1782742e-06,
+        "f1": 0.9841,
+        "exact": 0.905
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "MLP",
+        "threshold": 4.1782742e-06,
+        "f1": 0.9841,
+        "exact": 0.905
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "gap",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.0,
+        "exact": 0.0
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "distance",
+        "threshold": -0.13085028,
+        "f1": 0.0,
+        "exact": 0.0
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "gap",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.0,
+        "exact": 0.0
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "tangent",
+        "threshold": -0.14018114,
+        "f1": 0.0,
+        "exact": 0.0
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "gap",
+        "model": "MLP",
+        "threshold": 4.1782742e-06,
+        "f1": 0.7294,
+        "exact": 0.205
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "MLP",
+        "threshold": 4.1782742e-06,
+        "f1": 0.7294,
+        "exact": 0.205
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "val",
+        "model": "Transformer",
+        "threshold": -5.3922769,
+        "f1": 0.9875,
+        "exact": 0.92
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "Transformer",
+        "threshold": -5.6226489,
+        "f1": 0.9838,
+        "exact": 0.91
+      },
+      "f1_delta": -0.0037000000000000366
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "iid",
+        "model": "Transformer",
+        "threshold": -5.3922769,
+        "f1": 0.9863,
+        "exact": 0.91
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "Transformer",
+        "threshold": -5.6226489,
+        "f1": 0.986,
+        "exact": 0.91
+      },
+      "f1_delta": -0.00029999999999996696
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "gap",
+        "model": "Transformer",
+        "threshold": -5.3922769,
+        "f1": 0.6701,
+        "exact": 0.12
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "Transformer",
+        "threshold": -5.6226489,
+        "f1": 0.6921,
+        "exact": 0.15
+      },
+      "f1_delta": 0.02200000000000002
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "val",
+        "model": "CGT",
+        "threshold": -5.88906,
+        "f1": 0.9838,
+        "exact": 0.9
+      },
+      "reproduced": {
+        "split": "val",
+        "model": "CGT",
+        "threshold": -6.3770475,
+        "f1": 0.9838,
+        "exact": 0.9
+      },
+      "f1_delta": 0.0
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "iid",
+        "model": "CGT",
+        "threshold": -5.88906,
+        "f1": 0.9863,
+        "exact": 0.905
+      },
+      "reproduced": {
+        "split": "iid",
+        "model": "CGT",
+        "threshold": -6.3770475,
+        "f1": 0.9844,
+        "exact": 0.895
+      },
+      "f1_delta": -0.0018999999999999018
+    },
+    {
+      "seed": 44,
+      "original": {
+        "split": "gap",
+        "model": "CGT",
+        "threshold": -5.88906,
+        "f1": 0.7436,
+        "exact": 0.24
+      },
+      "reproduced": {
+        "split": "gap",
+        "model": "CGT",
+        "threshold": -6.3770475,
+        "f1": 0.7101,
+        "exact": 0.19
+      },
+      "f1_delta": -0.033500000000000085
+    }
+  ],
+  "note": "Python 3.13.7 / Windows vs stated Python 3.12.16 pilot; same numpy/scipy/sklearn/torch versions. No claim of bitwise neural reproducibility."
+}

@@ -1,0 +1,58 @@
+{
+  "config": {
+    "name": "experiment01_cpu_smoke",
+    "data_seed": 20270117,
+    "train": 400,
+    "val": 100,
+    "test": 200,
+    "context_pairs": 100,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "methods": [
+      "distance",
+      "tangent",
+      "hermite",
+      "pair",
+      "local",
+      "transformer",
+      "gnn",
+      "cgt"
+    ],
+    "epochs": 25,
+    "batch_size": 32,
+    "d": 32,
+    "lr": 0.003,
+    "threads": 2,
+    "device": "cpu",
+    "curvature": false,
+    "output": "outputs/experiment01",
+    "primary": "composition_micro_f1_cgt_minus_transformer_matching",
+    "practical_margin": 0.02,
+    "bootstrap": 2000
+  },
+  "generator_version": "endpoint-v1.0",
+  "source_hashes": {
+    "src/cgt/__init__.py": "9d04228bd063a19f640f73e5a82523cb6480073f3d4afa85ac536aea91f244ff",
+    "src/cgt/baselines.py": "1600b777c516488a7c1ca09c007e2217f627caa6fe7dfec8c30661c028ddfb15",
+    "src/cgt/cli.py": "40942008366557f664fb5890ed2f06ffd9b1f60abfdb0ed120f98d03297616dc",
+    "src/cgt/controls.py": "8e3b69cca39b8df407a25a922a54c1a96f099534e3804756078f3218b89dbf7d",
+    "src/cgt/data.py": "5f2c371bca0432c449d2ce4b6c69c8848faa92174582362fb834147c2159d42d",
+    "src/cgt/decoding.py": "3cbcc57e652dcb6ae0b046285f67c187d74a247b91850182c485d228f8adfe8a",
+    "src/cgt/geometry.py": "b7effbcded4ed01d0026836b081680feefe0b71220d04d1360d0c5ef2bb14507",
+    "src/cgt/metrics.py": "50e20618d4dd3a94a7ab189d30ef69a369e940de9fbf7f073a1ec9273f1b9b39",
+    "src/cgt/models.py": "7f4ebb210f4daf26cef1da3475c5e020408aa18d8d9b8337bbedead68ae48207",
+    "src/cgt/report.py": "dda28448680e7617d4ff56317d8d6c449332c105305e858c88d6e55f3cc4953f",
+    "src/cgt/training.py": "9200e0e2be1b6b924573aec78ad5483c26b38d54a9ba0a179ff65d3f3a33242d",
+    "src/cgt/visualization.py": "f4f51032392eed7ee2dc0b3227131c1ecfec4ae3b8fcdbdfaa1dc46dda136fa8"
+  },
+  "primary": "CGT minus B5 micro-F1 on Composition OOD, maximum-weight matching",
+  "criterion": "mean paired delta >= 0.02 and lower paired bootstrap CI > 0",
+  "tuning": "one fixed hyperparameter trial per method; checkpoint by val CE; validation-only threshold grid",
+  "scope": "CPU smoke, not target 10k benchmark; no raster superiority claim",
+  "created_utc": "2026-12-18T22:08:33Z"
+}

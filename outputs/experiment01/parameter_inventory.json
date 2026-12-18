@@ -1,0 +1,22 @@
+{
+  "pair": {
+    "active_parameters": 2626,
+    "registered_trainable_parameters": 32808
+  },
+  "local": {
+    "active_parameters": 6050,
+    "registered_trainable_parameters": 32808
+  },
+  "transformer": {
+    "active_parameters": 23138,
+    "registered_trainable_parameters": 32808
+  },
+  "gnn": {
+    "active_parameters": 12898,
+    "registered_trainable_parameters": 32808
+  },
+  "cgt": {
+    "active_parameters": 23334,
+    "registered_trainable_parameters": 32808
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "features": [
+    "radius_from_visible_scene_center",
+    "visible_fragment_length",
+    "visible_spacing"
+  ],
+  "validation_auc": 0.5677494824016563,
+  "validation_balanced_accuracy": 0.5411594202898551,
+  "none_prevalence": 0.49640287769784175,
+  "constant_accuracy": 0.5035971223021583,
+  "development_generator_before_fix_auc": 0.6583343425780147,
+  "fix": "IID visible fragment lengths independent of free ends; independent density per fragment",
+  "remaining_limitation": "weak radial/end-location cue remains; not claimed perfectly artifact-free"
+}

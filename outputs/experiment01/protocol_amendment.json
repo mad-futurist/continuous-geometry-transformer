@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-12-18T22:15:12Z",
+  "changes": [
+    "training JSON moved next to its checkpoint to avoid control/primary name collisions",
+    "resume rejects undocumented source changes before cached test results can be reused"
+  ],
+  "statistical_effect": "none: no forward, objective, optimizer, data or evaluation changes",
+  "changed_files": [
+    "src/cgt/cli.py",
+    "src/cgt/training.py"
+  ],
+  "approved_final_source_hashes": {
+    "src/cgt/__init__.py": "9d04228bd063a19f640f73e5a82523cb6480073f3d4afa85ac536aea91f244ff",
+    "src/cgt/baselines.py": "1600b777c516488a7c1ca09c007e2217f627caa6fe7dfec8c30661c028ddfb15",
+    "src/cgt/cli.py": "dadd9bd57a5b02ef1046aa7c438b0d92c071cac206bfe8196b19c3b279c539ad",
+    "src/cgt/controls.py": "8e3b69cca39b8df407a25a922a54c1a96f099534e3804756078f3218b89dbf7d",
+    "src/cgt/data.py": "5f2c371bca0432c449d2ce4b6c69c8848faa92174582362fb834147c2159d42d",
+    "src/cgt/decoding.py": "3cbcc57e652dcb6ae0b046285f67c187d74a247b91850182c485d228f8adfe8a",
+    "src/cgt/geometry.py": "b7effbcded4ed01d0026836b081680feefe0b71220d04d1360d0c5ef2bb14507",
+    "src/cgt/metrics.py": "50e20618d4dd3a94a7ab189d30ef69a369e940de9fbf7f073a1ec9273f1b9b39",
+    "src/cgt/models.py": "7f4ebb210f4daf26cef1da3475c5e020408aa18d8d9b8337bbedead68ae48207",
+    "src/cgt/report.py": "dda28448680e7617d4ff56317d8d6c449332c105305e858c88d6e55f3cc4953f",
+    "src/cgt/training.py": "e1f9eb7eded1f83f3247b8254b750d767b744f6e68d34a3a1c0cd23cd3e8bcf2",
+    "src/cgt/visualization.py": "f4f51032392eed7ee2dc0b3227131c1ecfec4ae3b8fcdbdfaa1dc46dda136fa8"
+  },
+  "original_code": "original differing files in frozen_source_snapshot, verified against original protocol hashes"
+}

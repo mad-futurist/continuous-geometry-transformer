@@ -1,0 +1,24 @@
+bias False active parameters 21826
+epoch 1 last batch loss 1.6200817823410034
+epoch 15 last batch loss 0.025950370356440544
+split 10000
+linked_end_top1 0.9850, kept edges 792
+Transformer threshold 2.6056193 microF1 0.9824 exact_scene 0.8900
+split 20000
+linked_end_top1 0.9838, kept edges 1593
+Transformer threshold 2.6056193 microF1 0.9834 exact_scene 0.9050
+split 30000
+linked_end_top1 0.7375, kept edges 651
+Transformer threshold 2.6056193 microF1 0.3829 exact_scene 0.0000
+bias True active parameters 21990
+epoch 1 last batch loss 1.6006015539169312
+epoch 15 last batch loss 0.024391500279307365
+split 10000
+linked_end_top1 0.9900, kept edges 804
+CGT threshold -5.4121054 microF1 0.9925 exact_scene 0.9500
+split 20000
+linked_end_top1 0.9866, kept edges 1609
+CGT threshold -5.4121054 microF1 0.9847 exact_scene 0.9050
+split 30000
+linked_end_top1 0.7416, kept edges 1495
+CGT threshold -5.4121054 microF1 0.6811 exact_scene 0.1450

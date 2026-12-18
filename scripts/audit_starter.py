@@ -1,4 +1,4 @@
-"""Verify archive preservation and compare reproduced seed-42 pilot metrics."""
+"""Verify archive preservation and compare reproduced pilot metrics by seed."""
 from pathlib import Path
 import hashlib
 import json
@@ -24,10 +24,14 @@ def parse(path):
         if m: rows.append({"split":split,"model":m[1],"threshold":float(m[2]),"f1":float(m[3]),"exact":float(m[4])})
     return rows
 comparisons=[]
-for old,new in (("results.txt","pilot42_reproduced.txt"),("neural.txt","neural42_reproduced.txt")):
-    for a,b in zip(parse(root/"starter"/old),parse(root/"outputs/audit"/new)):
-        comparisons.append({"original":a,"reproduced":b,"f1_delta":b["f1"]-a["f1"]})
-result={"source_files":checks,"seed42_comparisons":comparisons,
+for seed in (42,43,44):
+    suffix="" if seed==42 else str(seed)
+    for old,new in ((f"results{suffix}.txt",f"pilot{seed}_reproduced.txt"),
+                    (f"neural{suffix}.txt",f"neural{seed}_reproduced.txt")):
+        if not (root/"outputs/audit"/new).exists(): continue
+        for a,b in zip(parse(root/"starter"/old),parse(root/"outputs/audit"/new)):
+            comparisons.append({"seed":seed,"original":a,"reproduced":b,"f1_delta":b["f1"]-a["f1"]})
+result={"source_files":checks,"comparisons":comparisons,
         "note":"Python 3.13.7 / Windows vs stated Python 3.12.16 pilot; same numpy/scipy/sklearn/torch versions. No claim of bitwise neural reproducibility."}
 (root/"outputs/audit/starter_audit.json").write_text(json.dumps(result,indent=2),encoding="utf-8")
 print("unchanged",len(checks),"metrics compared",len(comparisons))

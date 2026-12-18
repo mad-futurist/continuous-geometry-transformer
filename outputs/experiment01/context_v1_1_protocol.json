@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-18T22:21:44Z",
+  "status": "post-hoc secondary diagnostic, never part of primary confirmatory metric",
+  "reason": "original gap/fragment ratio 1.76 vs training 0.12--0.35",
+  "change": "fragment length 0.8 and 32 points; fixed ABCD connection-end coordinates",
+  "frozen_weights_and_thresholds": true,
+  "n_pairs": 100
+}
