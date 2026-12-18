@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "continuous-geometry-transformer"
+version = "0.1.0"
+description = "Controlled endpoint continuation experiments with geometric attention"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "torch", "networkx", "matplotlib", "scikit-learn", "PyYAML"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+cgt = "cgt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

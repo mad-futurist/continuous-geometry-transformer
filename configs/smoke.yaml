@@ -1,0 +1,20 @@
+name: experiment01_cpu_smoke
+data_seed: 20270117
+train: 400
+val: 100
+test: 200
+context_pairs: 100
+seeds: [42, 43, 44, 45, 46]
+methods: [distance, tangent, hermite, pair, local, transformer, gnn, cgt]
+epochs: 25
+batch_size: 32
+d: 32
+lr: 0.003
+threads: 2
+device: cpu
+curvature: false
+output: outputs/experiment01
+primary: composition_micro_f1_cgt_minus_transformer_matching
+practical_margin: 0.02
+bootstrap: 2000
+

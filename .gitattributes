@@ -1,0 +1,8 @@
+* text=auto eol=lf
+starter/** -text
+CGT_prompt.md -text
+EXPERIMENT_REQUEST.md -text
+*.png binary
+*.npz binary
+*.pt binary
+
